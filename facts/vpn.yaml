@@ -37,4 +37,4 @@ system_roots: /etc/ssl/certs/ca-certificates.crt
 macos_root_keychain: /System/Library/Keychains/SystemRootCertificates.keychain
 
 # Official VPN documentation.
-official_url: https://www.thi.de/service/it-service/vpn/
+official_url: https://help.thi.de/help/de-de/7-vpn

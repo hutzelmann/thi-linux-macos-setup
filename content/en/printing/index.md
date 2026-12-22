@@ -11,9 +11,8 @@ double-sided, hole-punched and stapled output. Two queues live on the same print
 `${facts.printing.queue}` for staff and `${facts.printing.queue_students}` for students.
 Everything below applies to both; only the queue name changes.
 
-Official documentation: [THI printing service](${facts.printing.official_url}) ·
-[knowledge base: printing](${facts.official.kb_url}/8-drucken). Account or
-quota problems belong there, not here.
+Official documentation: [THI knowledge base: printing](${facts.printing.official_url}).
+Account or quota problems belong with THI IT, not here.
 
 ## Two things to know first
 
