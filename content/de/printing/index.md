@@ -2,7 +2,7 @@
 title: Drucken am Campus unter Linux und macOS
 description: Die Warteschlange ${facts.printing.queue} oder ${facts.printing.queue_students} unter Arch, Debian und macOS in CUPS einrichten, mit den lp-Rezepten für Duplex, Lochung und Heftung.
 os: [arch, debian, macos]
-translatedFrom: f68d55677bef39cd377a19d078d50ca8d9ac3a2a
+translatedFrom: 86c1b4ae41b54e9ecb720a608422b54f041966eb
 ---
 
 # Drucken
@@ -13,9 +13,8 @@ Warteschlangen: `${facts.printing.queue}` für Beschäftigte und
 `${facts.printing.queue_students}` für Studierende. Alles Folgende gilt für beide, nur
 der Name der Warteschlange ändert sich.
 
-Offizielle Dokumentation: [Druckservice der THI](${facts.printing.official_url}) ·
-[Wissensdatenbank: Drucken](${facts.official.kb_url}/8-drucken). Fragen zu Konto oder
-Druckguthaben gehören dorthin, nicht hierher.
+Offizielle Dokumentation: [Wissensdatenbank der THI: Drucken](${facts.printing.official_url}).
+Fragen zu Konto oder Druckguthaben gehören zur IT der THI, nicht hierher.
 
 ## Zwei Dinge vorab
 
