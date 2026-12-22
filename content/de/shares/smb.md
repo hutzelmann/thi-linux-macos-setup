@@ -2,7 +2,7 @@
 title: Netzlaufwerke (SMB) unter Linux und macOS
 description: Das Homeverzeichnis am Campus und Gruppenlaufwerke unter Arch, Debian und macOS über SMB einbinden, im Dateimanager oder mit mount, am Campus oder über VPN.
 os: [arch, debian, macos]
-translatedFrom: 0253e58000d2363c38643786cdb4d1c6549563e9
+translatedFrom: 554b69a90278c1fb8787a5390668711c570e76ff
 ---
 
 # Netzlaufwerke (SMB)
@@ -57,8 +57,9 @@ eintragen und `${facts.shares.domain}` als Domäne.
 ::: os macos
 
 Im Finder **Gehe zu → Mit Server verbinden** (`Cmd+K`), dann
-`smb://${facts.shares.home_server}/<kennung>`. Wird nach einer Domäne gefragt, nimm
-stattdessen `${facts.shares.domain}\<kennung>` als Benutzernamen.
+`smb://${facts.shares.home_server}/<kennung>`. Wird nach Name und Passwort gefragt,
+probiere zuerst nur `<kennung>`. Wird das abgelehnt, nimm
+`${facts.shares.domain}\<kennung>` als Benutzernamen.
 
 *Dieses Passwort im Schlüsselbund sichern* nur auf einem Rechner ankreuzen, der dir allein
 gehört.
