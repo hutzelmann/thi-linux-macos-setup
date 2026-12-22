@@ -55,8 +55,9 @@ enter `smb://${facts.shares.home_server}/<kennung>`. Enter your login when promp
 ::: os macos
 
 In Finder, **Go → Connect to Server** (`Cmd+K`), then
-`smb://${facts.shares.home_server}/<kennung>`. If asked for a domain, use
-`${facts.shares.domain}\<kennung>` as the user name instead.
+`smb://${facts.shares.home_server}/<kennung>`. When asked for a name and password, try
+the bare `<kennung>` first. If it is refused, use `${facts.shares.domain}\<kennung>` as
+the user name.
 
 Tick *Remember this password in my keychain* only on a machine that is yours alone.
 
