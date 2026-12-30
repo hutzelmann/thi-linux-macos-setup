@@ -177,7 +177,7 @@ async function main() {
   const manual = []
 
   for (const [locale, text] of [['en', title], ['de', titleDe]]) {
-    const entry = `      { text: '${text.replace(/'/g, "\\'")}', link: '/${locale}/${section}/${slug}' },`
+    const entry = `      { text: '${text.replace(/[\\']/g, '\\$&')}', link: '/${locale}/${section}/${slug}' },`
     const marker = new RegExp(`(link: '/${locale}/${section}/[^']*' \\},?\\n)`)
 
     if (marker.test(sidebar)) {
